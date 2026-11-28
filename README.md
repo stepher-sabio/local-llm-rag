@@ -122,7 +122,7 @@ If you change the embedding model, delete `chroma_db/` and upload the PDFs again
 
 ## Evaluation
 
-The experiments (embedding models, chunk sizes, LLMs, hybrid search and re-ranking), the results and the error analysis are in **[NN_Eval_Results.md](NN_Eval_Results.md)**.
+The experiments (embedding models, chunk sizes, LLMs, hybrid search and re-ranking), the results and the error analysis are in **[evaluation.md](evaluation.md)**.
 
 ---
 

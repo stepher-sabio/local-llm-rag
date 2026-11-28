@@ -1,6 +1,7 @@
-streamlit
-transformers
-sentence-transformers
-chromadb
-PyMuPDF
-langchain-text-splitters
+streamlit>=1.67
+transformers>=5.7
+sentence-transformers>=6.3
+chromadb>=1.5
+PyMuPDF>=2.1
+langchain-text-splitters>=1.2
+rank-bm25>=0.2
